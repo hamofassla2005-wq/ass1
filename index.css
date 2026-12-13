@@ -1,0 +1,73 @@
+*{
+    box-sizing: border-box;
+}
+
+
+@font-face {
+    font-family:jj jjkj ;
+    src: url(fontes/static/Roboto-Bold.ttf);
+ }
+
+p{
+    font-family: jjj jjkj;
+}
+
+body, h1{ 
+    margin: 20px;
+
+}
+
+body,h2{
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+.our-services{
+    background-color: aqua;
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+
+
+.dimo{
+    width: 33%;
+    background-color: blue;
+
+    
+
+
+}
+
+
+.dimo2{
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    bottom: 0;
+}
+
+.dimo img{
+    width: 100%;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+

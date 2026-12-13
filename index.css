@@ -2,7 +2,6 @@
     box-sizing: border-box;
 }
 
-<<<<<<< HEAD
 body{
 
 background-color: rgb(177, 176, 176);
@@ -22,7 +21,7 @@ border-radius: 10px;
 
 #nav-bar a{
     color: aliceblue;
-    background-color: rgb(27, 27, 27);
+    background-color: rgba(253, 244, 244, 0.151);
     padding: 5px;
     margin: 20px;
     border-radius: 20px;
@@ -31,7 +30,7 @@ border-radius: 10px;
 
 
 .abut-me{
-    background-color:rgb(255, 247, 247);
+    background-color:rgb(196, 190, 190);
     margin: 10px 10px 10px;
 width: 70%;
     margin: auto;
@@ -70,7 +69,7 @@ padding-left: 10px;
 
 
 .bg-red{
-    background-color:rgb(241, 239, 239);
+    background-color:rgb(184, 180, 180);
     width: 80%;
     margin: auto;
     border-radius: 40px;
@@ -94,7 +93,7 @@ border-radius: 20px;
 }
 
 .cards{
-    background-color: rgb(245, 237, 237);
+    background-color: rgb(206, 201, 201);
     width: 200px;
 display: inline-block;
 margin: auto;
@@ -109,7 +108,7 @@ margin: 30px 20PX;
 
 
 .experience{
-    background-color: rgb(253, 252, 252);
+    background-color: rgb(224, 223, 223);
     width: 90%;
     padding: 20px;
     margin: auto;
@@ -150,81 +149,10 @@ margin: 30px 20PX;
 
 .foter a{
     margin: 30px;
-    background-color: rgb(250, 251, 252);
+    background-color: aliceblue;
     color: black;
     border-radius: 20px;
     padding: 5px;
     text-decoration: none;
  
 }
-=======
-
-@font-face {
-    font-family:jj jjkj ;
-    src: url(fontes/static/Roboto-Bold.ttf);
- }
-
-p{
-    font-family: jjj jjkj;
-}
-
-body, h1{ 
-    margin: 20px;
-
-}
-
-body,h2{
-    margin: 0;
-}
-
-
-
-
-
-
-
-
-.our-services{
-    background-color: aqua;
-    width: 100%;
-    text-align: center;
-    padding: 20px;
-}
-
-
-
-
-
-.dimo{
-    width: 33%;
-    background-color: blue;
-
-    
-
-
-}
-
-
-.dimo2{
-    background-color: rgba(0, 0, 0, 0.5);
-    position: absolute;
-    bottom: 0;
-}
-
-.dimo img{
-    width: 100%;
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
->>>>>>> 0bf31dc0d6041c9b70a7a9104505e84758befef1
